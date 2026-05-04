@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mic-volume-lock" path="/org/gnome/shell/extensions/mic-volume-lock/">
+    <key name="enabled" type="b">
+      <default>false</default>
+      <summary>Enable Mic Lock</summary>
+      <description>Whether the extension should lock the default microphone volume.</description>
+    </key>
+    <key name="volume" type="u">
+      <default>uint32 70</default>
+      <summary>Locked Volume</summary>
+      <description>The desired microphone volume percentage.</description>
+    </key>
+    <key name="interval" type="u">
+      <default>uint32 1000</default>
+      <summary>Reapply Interval</summary>
+      <description>The interval in milliseconds between each volume reapply operation.</description>
+    </key>
+    <key name="unmute" type="b">
+      <default>true</default>
+      <summary>Automatically Unmute</summary>
+      <description>Whether the extension should force the default microphone to stay unmuted.</description>
+    </key>
+  </schema>
+</schemalist>

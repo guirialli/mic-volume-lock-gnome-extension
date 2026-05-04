@@ -1,0 +1,28 @@
+# GNOME/GSettings build artifacts
+schemas/gschemas.compiled
+
+# Nix
+result
+result-*
+.direnv/
+
+# Node leftovers from the previous CLI version
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

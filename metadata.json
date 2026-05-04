@@ -1,0 +1,7 @@
+{
+  "uuid": "mic-volume-lock@local",
+  "name": "Mic Volume Lock",
+  "description": "Lock the default microphone volume using PipeWire/WirePlumber.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.mic-volume-lock"
+}

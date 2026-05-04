@@ -1,0 +1,22 @@
+{
+  "name": "microphone-locker",
+  "version": "0.1.0",
+  "description": "CLI para travar o volume do microfone default com PipeWire/wpctl",
+  "private": true,
+  "bin": {
+    "mic-lock": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "lock": "node src/index.js",
+    "test:run": "node src/index.js --help"
+  },
+  "keywords": [
+    "pipewire",
+    "wireplumber",
+    "nixos",
+    "microphone",
+    "cli"
+  ],
+  "license": "MIT"
+}
